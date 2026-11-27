@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise - Personal Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section with Logo Image -->
+    <header>
+        <img src="https://via.placeholder.com/40" alt="SpendWise Logo" width="40" class="logo">
+        <h1>SpendWise Budget Tracker</h1>
+    </header>
+
+    <main>
+        <!-- Collapsible Interactive Instructions -->
+        <section class="instructions-section">
+            <details>
+                <summary>How to use this tracker</summary>
+                <p>Use the form below to add new expenses by entering the name, amount, category, and date. Your saved expenses will appear in the expense table.</p>
+            </details>
+        </section>
+
+        <!-- Upgraded Add Expense Form Section -->
+        <section class="add-expense-section">
+            <h2>Add New Expense</h2>
+            <form id="expense-form">
+                <div>
+                    <label for="expense-name">Expense Name:</label>
+                    <input type="text" id="expense-name" placeholder="e.g. Groceries" required>
+                </div>
+
+                <div>
+                    <label for="expense-amount">Amount ($):</label>
+                    <input type="number" id="expense-amount" placeholder="e.g. 50" required>
+                </div>
+
+                <div>
+                    <label for="expense-category">Category:</label>
+                    <select id="expense-category">
+                        <option value="food">Food</option>
+                        <option value="transport">Transport</option>
+                        <option value="rent">Rent</option>
+                        <option value="entertainment">Entertainment</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="expense-date">Date:</label>
+                    <input type="date" id="expense-date">
+                </div>
+
+                <button type="button" id="add-expense-btn">Add Expense</button>
+            </form>
+        </section>
+
+        <!-- Expenses Table Section -->
+        <section class="expenses-section">
+            <h2>Expenses History</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Grocery Shopping</td>
+                        <td>$85.50</td>
+                        <td>Food</td>
+                        <td>2026-03-01</td>
+                    </tr>
+                    <tr>
+                        <td>Bus Pass</td>
+                        <td>$45.00</td>
+                        <td>Transport</td>
+                        <td>2026-03-02</td>
+                    </tr>
+                    <tr>
+                        <td>Monthly Rent</td>
+                        <td>$750.00</td>
+                        <td>Rent</td>
+                        <td>2026-03-03</td>
+                    </tr>
+                    <tr>
+                        <td>Movie Ticket</td>
+                        <td>$15.00</td>
+                        <td>Entertainment</td>
+                        <td>2026-03-04</td>
+                    </tr>
+                    <tr>
+                        <td>Coffee & Snack</td>
+                        <td>$8.25</td>
+                        <td>Food</td>
+                        <td>2026-03-05</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Embedded YouTube Multimedia Video Section -->
+        <section class="media-section">
+            <h2>Budgeting Tips & Tricks</h2>
+            <iframe 
+                width="560" 
+                height="315" 
+                src="https://www.youtube.com/embed/sVKQn2Iftkc" 
+                title="Budgeting for Beginners" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </section>
+    </main>
+
+</body>
+</html>
