@@ -1,0 +1,113 @@
+/* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.logo {
+    vertical-align: middle;
+}
+
+/* 1 & 4. Table Styling & Hover States */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #fff;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px 14px;
+    text-align: left;
+}
+
+th {
+    background-color: #2c3e50;
+    color: #ffffff;
+}
+
+/* Position Pseudo-Class: Alternating row background colors */
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* Position Pseudo-Class: First table row highlighting */
+tbody tr:first-child {
+    font-weight: bold;
+}
+
+/* Interactive Hover State for Rows */
+tbody tr:hover {
+    background-color: #e2f0d9;
+}
+
+/* 2 & 4. Form and Button Controls */
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 6px;
+    max-width: 400px;
+}
+
+form > div {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+button {
+    background-color: #27ae60;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer; /* Pointer hand icon on hover */
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #219150;
+}
+
+/* 5. Advanced CSS Selectors */
+
+/* Direct Child Selector */
+.add-expense-section > h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #27ae60;
+    padding-bottom: 5px;
+}
+
+/* Descendant Selector */
+.expenses-section td {
+    font-size: 14px;
+}
+
+/* Focus State Selector */
+input:focus, select:focus {
+    outline: 2px solid #27ae60;
+    border-color: transparent;
+}
+
+/* Negation Pseudo-Class Selector */
+input:not([type="button"]) {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
